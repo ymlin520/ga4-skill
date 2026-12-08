@@ -276,8 +276,8 @@
     ],
     "dashboardTitle": "GA4 + GSC 每日更新儀表板",
     "refreshMeta": {
-        "refreshedAtIso": "2026-12-07T14:01:34+08:00",
-        "refreshedAtLabel": "2026-12-07 14:01:34",
+        "refreshedAtIso": "2026-12-08T17:42:33+08:00",
+        "refreshedAtLabel": "2026-12-08 17:42:33",
         "timezone": "Asia/Taipei",
         "sourceMode": "mock",
         "dailySchedule": "08:00"
